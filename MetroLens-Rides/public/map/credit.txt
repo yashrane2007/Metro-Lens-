@@ -1,0 +1,4 @@
+© OpenStreetMap contributors. Cartography for MetroLens rendered from OpenStreetMap Shortbread vector tiles under ODbL.
+https://www.openstreetmap.org/copyright
+https://vector.openstreetmap.org/
+Web Mercator with 256 px tiles. Central map 2560 x 2560, zoom 15, origin (23101, 14662). Regional map 2048 x 2048, zoom 13, origin (5772, 3662).
