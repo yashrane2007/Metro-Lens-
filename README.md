@@ -274,8 +274,6 @@ transforms everyday commuting into an opportunity for discovery.
 
 **Yash Rane**
 
-B.Tech Computer Science and Engineering  
-DY Patil International University, Pune
 
 ---
 
