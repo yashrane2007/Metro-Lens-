@@ -17,6 +17,7 @@ and optimise their travel experience.
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 ---
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Website-00C853?style=for-the-badge&logo=vercel&logoColor=white)]((https://metrolens-ai-rho.vercel.app/))
 
 ## 💡 The Problem
 
