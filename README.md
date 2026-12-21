@@ -8,8 +8,8 @@ Pune journey planner with Google Places autocomplete, transit directions, destin
 
 | Variable | Value |
 | --- | --- |
-| GOOGLE_MAPS_API_KEY | Your Google Maps key for Places API (New) and Routes |
-| GEMINI_API_KEY | Your Gemini API key |
+| GOOGLE_MAPS_API_KEY |Google Maps key for Places API (New) and Routes |
+| GEMINI_API_KEY | Gemini API key |
 | MAPS_DEMO_MODE | true |
 
 Keep keys server-side. Never prefix them with VITE_. Replace any keys pasted into chat before deploying. Demo mode omits unsupported photos and reviews. Google account settings determine quotas and charges. The app does not enable billing or enforce a spending limit.
